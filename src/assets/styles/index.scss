@@ -1,0 +1,48 @@
+@import "reset.scss";
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+//screen-sizes
+$screen-md-min: 768px;
+$screen-lg-min: 1280px;
+
+@mixin md {
+  @media (min-width: #{$screen-md-min}) {
+    @content;
+  }
+}
+
+@mixin lg {
+  @media (min-width: #{$screen-lg-min}) {
+    @content;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.container {
+  width: 100%;
+  max-width: $screen-lg-min;
+  margin: 0 auto;
+}
+
+// colors
+$m-brown: #3c2508;
+
+h1 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1.2;
+  b {
+    font-weight: 800;
+  }
+}
